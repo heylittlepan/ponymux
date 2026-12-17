@@ -2,6 +2,59 @@
 
 Selected release highlights, newest first. The [website changelog](https://ponymux.com/changelog/) is the main release history and includes version downloads.
 
+## 0.22.0
+
+- PonyMux for Linux: a native app for x64 and ARM64, with a `.deb` for Ubuntu 24.04 or later and an `.rpm` for Fedora 43 or later. It has the same Terminals, Lists, Sessions, search, Inspector, and Remote Control as on Mac and Windows, and updates install from inside the app. [Download for Linux →](https://ponymux.com/download?linux=1&utm_source=github&utm_medium=readme&utm_campaign=0.22.0)
+- PonyMux can open when you log in and wake the agents that were running when you quit, one at a time. Both are off until you turn them on in Settings → General → Startup.
+- PonyMux can send `continue` for you when a dropped connection stops Claude Code mid-reply. It is off by default, in Settings → General → Sessions.
+- On the Mac, restarting, shutting down, or logging out no longer stops at PonyMux's quit confirmation. After a crash or a power cut, Suspended lists the agents that were running.
+- Quick Launch starts agents installed outside your PATH. Antigravity shows an hourglass while it waits on background work, and its pull requests appear in the Inspector. ChatGPT's built-in pets are back on Mac and Windows.
+
+## 0.21.0
+
+- Antigravity CLI support: `agy` works like Claude Code, Codex, and Grok, with status, approvals, usage, Sessions, search, resume, Handoff, and Remote Control. [Antigravity CLI in PonyMux →](https://ponymux.com/blog/antigravity-cli-in-ponymux?utm_source=github&utm_medium=readme&utm_campaign=0.21.0)
+- Sessions, search, Handoff, Fork, and usage work with Grok 2.0, and Grok 1.0 sessions still open.
+- Search results are grouped by Terminal with their sessions underneath, and can be filtered by List, Reaction, agent, and time.
+- Find text in the notes, pages, and Artifacts you open in the Files panel. Plans and images that agents keep in their own folders now appear in Outputs.
+- A native build for Windows on ARM, with its own installer and updates.
+- Claude Code sessions resume, fork, and hand off in their own folder, and a fork remembers the session it came from. Trackpad scrolling in the Terminal is smooth on the Mac.
+
+## 0.20.0
+
+- The Files panel opens Markdown notes, HTML pages, and Artifacts beside your session, with a tidier home for Pinned, Recent, Project files, and Outputs. Notes follow your terminal theme, update when the file changes, and can be zoomed. [What's new in 0.20 →](https://ponymux.com/blog/read-what-your-agent-wrote?utm_source=github&utm_medium=readme&utm_campaign=0.20.0)
+- Attach files, folders, and images to the task you start from a new Terminal, and add extra launch arguments for each agent. Drag your logins into the order you want.
+- Saving is faster and no longer blocks the window, and PonyMux asks before quitting if a save is stuck.
+- Claude Code, Codex, and Grok all say "Waiting for input" when they ask you something, and the context and effort shown come from each agent's own session record.
+
+## 0.19.0
+
+- Start an agent from a new Terminal: write the task, pick a model, effort, folder, and login, then press Enter. Your own CLI decides which models and levels you see. [What's new in 0.19 →](https://ponymux.com/blog/one-agent-two-logins?utm_source=github&utm_medium=readme&utm_campaign=0.19.0)
+- Claude Code, Codex, and Grok can each have several logins. The sidebar shows usage for each, and a session comes back under the login it used when you resume, fork, or wake it.
+- Export a Claude Code Artifact, and the Artifacts it links to if you want, as a folder or a zip you can open from disk.
+- A yellow dot tells you when an agent's login has expired, and Remote Control shows usage and the login per session.
+
+## 0.18.0
+
+- Show a collection's Terminals as a tab bar above the terminal. Drag tabs to reorder them, open the overflow list when there are many, and hover a tab for a quick look. [What's new in 0.18 →](https://ponymux.com/blog/see-what-your-agent-sees?utm_source=github&utm_medium=readme&utm_campaign=0.18.0)
+- Agent View: when an agent takes a screenshot or reads an image, the picture appears in a small window over its Terminal and in the Inspector. Flip through the last 20. Nothing is saved to disk.
+- Each usage window marks where an even pace would have you by now, and warns you when you are ahead of it.
+- The Remote Control web app shows the same pictures, and a usage panel with your plans.
+- On Windows, the update button opens a dialog with the release notes and how many running agents the restart will end.
+
+## 0.17.0
+
+- PonyMux Pro is open: share your agents from up to 10 computers at once, and unlock the Theme Pack. Free keeps the whole app and Remote Control from one computer. [PonyMux Pro is here →](https://ponymux.com/blog/ponymux-pro-is-here?utm_source=github&utm_medium=readme&utm_campaign=0.17.0)
+- The Theme Pack adds eight themes and eight cursor effects.
+- A Claude Code background session that reports itself idle no longer counts as busy.
+
+## 0.16.0
+
+- Remote Control: watch your agents from your phone or any browser at my.ponymux.com, on Mac and Windows. Take over to type, send files and images, and change a Terminal's text size. It's free from one computer. [What's new in 0.16 →](https://ponymux.com/blog/answer-your-coding-agent-from-your-phone?utm_source=github&utm_medium=readme&utm_campaign=0.16.0)
+- Collapse the sidebar to a slim strip of icons and hover over it to peek it open. Agent Integrations now sit at the bottom, one line per agent.
+- Resume an archived or trashed Terminal in one click, create a Terminal directly in any List, and wake every suspended agent at once with Wake All.
+- Change one Terminal's text size without touching the others.
+- Pasted file paths are escaped for the shell in front, and the first Esc after launch reaches the Terminal.
+
 ## 0.15.0
 
 - Select several Terminals and they appear side by side, live. Click a pane to type in it without leaving the group, drag a pane's title bar to reorder, and wake every sleeping Terminal in the selection at once. It's off until you pick a layout from the Preview Layout button in the toolbar. [What's new in 0.15 →](https://ponymux.com/blog/watch-several-agents-at-once?utm_source=github&utm_medium=readme&utm_campaign=0.15.0)
