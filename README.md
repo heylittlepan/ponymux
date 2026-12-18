@@ -53,7 +53,7 @@ Connect each provider you use for live agent status, notifications, session hist
 
 ### About 100 MB. Opens before you blink.
 
-No Electron, no bundled browser. On the Mac, a native Swift app with a [Ghostty-powered terminal](https://github.com/ghostty-org/ghostty), one build for Apple silicon and Intel — built to stay open all day.
+No Electron, no bundled browser. On the Mac, a native Swift app with a [Ghostty-powered terminal](https://github.com/ghostty-org/ghostty), one build for Apple silicon and Intel — built to stay open all day. On Linux, a native GTK 4 app with the same terminal engine.
 
 ## Try it with your next task
 

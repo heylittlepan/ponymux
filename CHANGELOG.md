@@ -5,7 +5,7 @@ Selected release highlights, newest first. The [website changelog](https://ponym
 ## 0.22.0
 
 - PonyMux for Linux: a native app for x64 and ARM64, with a `.deb` for Ubuntu 24.04 or later and an `.rpm` for Fedora 43 or later. It has the same Terminals, Lists, Sessions, search, Inspector, and Remote Control as on Mac and Windows, and updates install from inside the app. [Download for Linux →](https://ponymux.com/download?linux=1&utm_source=github&utm_medium=readme&utm_campaign=0.22.0)
-- PonyMux can open when you log in and wake the agents that were running when you quit, one at a time. Both are off until you turn them on in Settings → General → Startup.
+- PonyMux can open when you log in and wake the agents that were running when you quit, one at a time. Both are off until you turn them on in Settings → General → Startup. [What's new in 0.22 →](https://ponymux.com/blog/auto-resume-your-agents-after-a-restart?utm_source=github&utm_medium=readme&utm_campaign=0.22.0)
 - PonyMux can send `continue` for you when a dropped connection stops Claude Code mid-reply. It is off by default, in Settings → General → Sessions.
 - On the Mac, restarting, shutting down, or logging out no longer stops at PonyMux's quit confirmation. After a crash or a power cut, Suspended lists the agents that were running.
 - Quick Launch starts agents installed outside your PATH. Antigravity shows an hourglass while it waits on background work, and its pull requests appear in the Inspector. ChatGPT's built-in pets are back on Mac and Windows.
