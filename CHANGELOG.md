@@ -2,6 +2,14 @@
 
 Selected release highlights, newest first. The [website changelog](https://ponymux.com/changelog/) is the main release history and includes version downloads.
 
+## 0.23.0
+
+- See what your agents changed: Changes, in the Inspector and Files, lists the files your agent edited in this session, grouped by repository or worktree. Click one to see its diff. Remote Control on the web shows them too. [What's new in 0.23 →](https://ponymux.com/blog/see-what-your-agents-changed?utm_source=github&utm_medium=readme&utm_campaign=0.23.0)
+- Clean up worktrees without losing work: open Worktrees from the Files home. It ticks the ones that are safe to remove, including squash-merged work, and gives a reason for each one it keeps. Branches stay, and it can clear build caches too.
+- Source files and Markdown code blocks are highlighted in 31 languages, using your terminal theme's colors.
+- The Inspector shows which account your Default profile uses and how much of Claude's context window is used. Terminals show when Claude Code is waiting at the folder trust prompt.
+- Pasting an image into Quick Launch no longer breaks the launch, and a failed launch gives your prompt back. Interrupting Codex or Grok no longer sends a "done" notification.
+
 ## 0.22.0
 
 - PonyMux for Linux: a native app for x64 and ARM64, with a `.deb` for Ubuntu 24.04 or later and an `.rpm` for Fedora 43 or later. It has the same Terminals, Lists, Sessions, search, Inspector, and Remote Control as on Mac and Windows, and updates install from inside the app. [Download for Linux →](https://ponymux.com/download?linux=1&utm_source=github&utm_medium=readme&utm_campaign=0.22.0)
