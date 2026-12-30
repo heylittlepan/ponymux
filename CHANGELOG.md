@@ -2,6 +2,14 @@
 
 Selected release highlights, newest first. The [website changelog](https://ponymux.com/changelog/) is the main release history and includes version downloads.
 
+## 0.24.0
+
+- Read a whole conversation as a page beside its Terminal: click any session in the Sessions panel for the prompts, replies, tool steps, diffs, images, and subagents. The page follows new messages, and you can find text and jump between your prompts. Claude Code, Codex, Grok, and Antigravity all look the same there. [What's new in 0.24 →](https://ponymux.com/blog/work-in-the-terminal-read-it-like-a-page?utm_source=github&utm_medium=readme&utm_campaign=0.24.0)
+- Sessions lists every session PonyMux finds in your project, including ones started outside it, and keeps a copy of those Claude Code would delete after 30 days. Search them, then resume, fork, or hand off.
+- Read and start sessions from the web in Remote Control too. Each has its own switch in Settings → Account, and both are off until you turn them on.
+- Designs, slides, docs, sheets, and whiteboards that Claude Code makes on claude.ai open in Files and Remote Control, without signing in to claude.ai.
+- Requests Codex approves by itself no longer leave a Terminal waiting, and handing off a fork keeps the conversation from before it. In Worktrees, you choose which build caches to clear.
+
 ## 0.23.0
 
 - See what your agents changed: Changes, in the Inspector and Files, lists the files your agent edited in this session, grouped by repository or worktree. Click one to see its diff. Remote Control on the web shows them too. [What's new in 0.23 →](https://ponymux.com/blog/see-what-your-agents-changed?utm_source=github&utm_medium=readme&utm_campaign=0.23.0)
